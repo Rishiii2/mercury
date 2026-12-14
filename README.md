@@ -40,7 +40,8 @@ sudo apt update && sudo apt install -y \
     ros-humble-ros2-controllers \
     ros-humble-xacro \
     ros-humble-rplidar-ros \
-    ros-humble-realsense2-camera
+    ros-humble-realsense2-camera \
+    ros-humble-tf-transformations
 
 # Install workspace dependencies via rosdep
 rosdep update

@@ -21,6 +21,7 @@ RUN apt update && apt install -y \
     ros-humble-xacro \
     ros-humble-rplidar-ros \
     ros-humble-realsense2-camera \
+    ros-humble-tf-transformations \
     sudo \
     git \
     vim \
